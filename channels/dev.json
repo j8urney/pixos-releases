@@ -1,15 +1,21 @@
 {
-  "version": "0.2.0-dev.217+217",
-  "display_version": "0.2.0-dev.217",
-  "build": 217,
+  "version": "0.2.0-dev.218+218",
+  "display_version": "0.2.0-dev.218",
+  "build": 218,
   "channel": "dev",
-  "commit": "9487ae6",
-  "notes": "- release.sh: fix Beta/Dev publish and the Studio update tarball (#50)\n- Output mapping: drop the Transform tab; scale and turn from the real corners (#48)\n- Compose: delete layers, rename clips anywhere, library in tabs (#49)",
-  "pub_date": "2026-12-02T05:14:35Z",
+  "commit": "2098bb4",
+  "notes": "- check.sh: test a development build when run from release.sh (#51)",
+  "pub_date": "2026-12-02T17:03:22Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRmZKQmgzWXdRTEFadUdzekdMVFlKNnNrME83TDBNbmNRK2w2em1NOVNzSHh4VUh3Z0lTNjRWaXQ0ZGFCL2NLc052a1ZTUWZsVFR4MW5xeGZyVnZzMEJhdi9ZWVBtT1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg4NDczCWZpbGU6UGl4T1MtU3R1ZGlvLW1hY29zLWFybTY0LmFwcC50YXIuZ3oKMG9CZ0xTVzExVkJyb1p6Z0w3Uk5mdHZTY3Y5aWlKU2d0aC91azlBcEFhZHRhNldjbUloNDVhd2E1Tk45KysvaWlWNXprSDJVSjV4NkNRTnMyNnFoREE9PQo=",
-      "url": "https://github.com/j8urney/pixos-releases/releases/download/dev-217-9487ae6/PixOS-Studio-macos-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRmZKQmgzWXdRTE1sSzBSOCtRTlpXWWU3UCsrWXFZcUFvNUsyVTd3dDZqSFE1MWVaMWE4MG4zTnFzNmsza0hZZFpKa1M5Q1VhOXlnbzFoZTFORTd0S1NrdTF3Z2VObFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMwNzc4CWZpbGU6UGl4T1MtU3R1ZGlvLW1hY29zLWFybTY0LmFwcC50YXIuZ3oKZStCT1JQcTlaVTltSVV3ZlIwUWhLY1NnZVA4YkRCS2k5YzVlQ3ZWQnhWQ2pHVTluWFVrVjROTE5GUGNKbUZLbWZNbjA5dkxyTW5JMTQ2aFNOOE0rQUE9PQo=",
+      "url": "https://github.com/j8urney/pixos-releases/releases/download/dev-218-2098bb4/PixOS-Studio-macos-arm64.app.tar.gz"
+    }
+  },
+  "node": {
+    "linux-arm64": {
+      "url": "https://github.com/j8urney/pixos-releases/releases/download/dev-218-2098bb4/pixos-node-linux-arm64.tar.gz",
+      "sha256": "01ce0f9f09bdb2f09dc4a5f74a8a06f5f580f11d3b291914bc682606eb877770"
     }
   }
 }
