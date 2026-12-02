@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0-dev.214+214",
+  "display_version": "0.2.0-dev.214",
+  "build": 214,
+  "channel": "dev",
+  "commit": "9ad1cb6",
+  "notes": "- Release channels (Stable, Beta, Dev) and auto-update (#46)\n- Output mapping: transform box, multi-select, hard/smooth mesh connections (#47)\n- Autosave, Save As/Open, quit warning and version history (#45)\n- Restyle sliders like Resolume: filled bars, centred line with a centre dot (#44)\n- Compose and colour fixes: one library, clip header, side and turn handles, cue list on Show, palettes on this Mac (#43)\n- Colour picker: wheel, hex and RGB entry, show colours, presets (#42)\n- Fix the Mac UI build: rename toast.svelte.ts so it can't clash with Toast.svelte (#41)\n- Draw clip objects, generators and effects (#39)\n- Compose v2: clip pool, objects, effects, drag and drop, right-click menus (#40)\n- Output: route slices to one show layer, and show input and output mapping side by side (#37)\n- Clips become scenes of objects (show format 5) (#38)\n- Previews at 30 fps: canvas display, faster polling, higher device cap (#36)\n- Previews: swap pictures without blanking, and send each picture once (#35)\n- GPU timer readback: as_chunks, for the newer clippy on the Mac\n- Engine: read GPU timestamps with as_chunks (newer clippy lint)\n- Studio: resizable panels and pop-out windows\n- pixos-ctl preview: save live preview pictures of any target\n- Studio: stop the Show monitor restarting its preview feed every poll (#32)\n- Compose plays the clip being edited, live, without putting it on the outputs\n- Studio: drop the Overlays tab and demo overlays; registry regenerated for format 4\n- Draw clip graphics in the renderer; show format 4 drops overlays\n- Studio: Show clip grid, Compose clip editor and one cue list editor\n- One looping cue list of looks; graphics in clips; show format 3\n- One-decoder loop uses the library's duration even without fps or codec\n- Whole-file loops play in one ffmpeg (-stream_loop) instead of one per pass\n- Decoders run at nice 10 so a loop's new ffmpeg can't starve the frame loop\n- Frame times log each slow frame; playback logs loops at debug\n- Pairing card test waits for the preview to be read back\n- Leaner shaders for small GPUs; GPU timestamps in the frame times\n- Draw outputs only when the picture changes; opaque output surfaces",
+  "pub_date": "2026-12-02T04:50:33Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRmZKQmgzWXdRTEdPT2pqeFVQYUcxRjdtakw2aWRyc1U4Kzd0S3A4b2xicnlESWppbkJHNVVrdTB6Q0c2cW5DdUJha3pUNnNxMytKejlidUFEUDc2NHREN29BeEtRN1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg3MDE3CWZpbGU6UGl4T1MtU3R1ZGlvLW1hY29zLWFybTY0LmFwcC50YXIuZ3oKWE9Qems2SEd1TEN5WTFoUW1QK09waDNiUGx3M1VXV3dSNUlhb2RtR3gvQnB6Ky9BMUxBbjBNZ241TjBoTCtvdE1uRHF2RHBaNEQvanJNU2x2V0Q1QXc9PQo=",
+      "url": "https://github.com/j8urney/pixos-releases/releases/download/dev-214-9ad1cb6/PixOS-Studio-macos-arm64.app.tar.gz"
+    }
+  }
+}
